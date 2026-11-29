@@ -1,0 +1,430 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #0B0B0F;
+  color: #F5F5F7;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 9px;
+  padding: 12px 22px;
+  background: #7851C8;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #916BE0;
+  transform: translateY(-2px);
+}
+
+/* AUTH PAGE */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: radial-gradient(circle at top, #30204f, #0B0B0F 65%);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 42px;
+  background: #15141C;
+  border: 1px solid #34264D;
+  border-radius: 20px;
+  box-shadow: 0 20px 70px #0008;
+}
+
+.auth-card h1,
+.navbar h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #B69AFF;
+}
+
+.auth-card h1 {
+  font-size: 32px;
+  text-align: center;
+}
+
+.auth-card > p {
+  text-align: center;
+  color: #aaa;
+  margin: 14px 0 25px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+  border: 1px solid #393044;
+  border-radius: 9px;
+  background: #201D29;
+  color: white;
+  outline: none;
+}
+
+.auth-card input:focus,
+.create-post textarea:focus {
+  border-color: #916BE0;
+}
+
+.auth-card button {
+  width: 100%;
+}
+
+.auth-card p:last-child {
+  cursor: pointer;
+  color: #B69AFF;
+  font-size: 14px;
+  margin-top: 22px;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #15141C;
+  border-bottom: 1px solid #30263D;
+}
+
+.navbar div {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar span {
+  color: #ccc;
+}
+
+.feed {
+  width: 100%;
+  max-width: 760px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+.create-post,
+.post-card,
+.posts-section {
+  background: #15141C;
+  border: 1px solid #30263D;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.create-post h2,
+.posts-section h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  margin-bottom: 20px;
+}
+
+.create-post textarea {
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+  padding: 16px;
+  background: #201D29;
+  color: white;
+  border: 1px solid #393044;
+  border-radius: 10px;
+  outline: none;
+  font: inherit;
+  margin-bottom: 15px;
+}
+
+.posts-section > button {
+  margin-bottom: 20px;
+}
+
+.posts-section > p {
+  color: #aaa;
+  padding: 15px 0;
+}
+
+.post-card h3 {
+  color: #B69AFF;
+  margin-bottom: 12px;
+}
+
+.post-card p {
+  color: #ddd;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 18px;
+  }
+
+  .navbar span {
+    display: none;
+  }
+
+  .auth-card {
+    padding: 28px;
+  }
+
+  .feed {
+    margin-top: 25px;
+  }
+}
+.create-post h2,
+.posts-section h2 {
+  color: #F5F5F7;
+}
+.post-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 22px;
+  padding-top: 15px;
+  border-top: 1px solid #30263D;
+}
+
+.post-actions button {
+  padding: 9px 18px;
+}
+
+.post-actions span {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.comment-section {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #30263D;
+}
+
+.comment-section form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.comment-section input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 15px;
+  background: #201D29;
+  color: white;
+  border: 1px solid #393044;
+  border-radius: 9px;
+  outline: none;
+}
+
+.comment-section input:focus {
+  border-color: #916BE0;
+}
+
+.comment-section p {
+  color: #ccc;
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
+.comment-section strong {
+  color: #B69AFF;
+}
+
+@media (max-width: 500px) {
+  .comment-section form {
+    flex-direction: column;
+  }
+}
+.delete-post-btn {
+  margin-top: 15px;
+  background: #8B2635;
+  color: white;
+}
+
+.delete-post-btn:hover {
+  background: #B83245;
+}
+.users-section {
+  background: #15141C;
+  padding: 25px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+  border: 1px solid #30263F;
+}
+
+.users-section h2 {
+  color: #B69AFF;
+  margin-bottom: 20px;
+}
+
+.user-card {
+  background: #0B0B0F;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #30263F;
+}
+
+.user-card h3 {
+  color: #F5F5F7;
+  margin-bottom: 8px;
+}
+
+.user-card p {
+  color: #B8B5C2;
+  margin-bottom: 10px;
+}
+
+.user-card button {
+  background: #7851C8;
+  color: white;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.user-card button:hover {
+  background: #916BE0;
+}
+.profile-section {
+  background: #15141C;
+  padding: 25px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+  border: 1px solid #30263F;
+}
+
+.profile-section h2 {
+  color: #B69AFF;
+  margin-bottom: 20px;
+}
+
+.profile-card {
+  background: #0B0B0F;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #30263F;
+}
+
+.profile-card h3 {
+  color: #F5F5F7;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.profile-card p {
+  color: #B8B5C2;
+  margin-bottom: 12px;
+}
+
+.profile-stats {
+  display: flex;
+  gap: 25px;
+  margin-top: 18px;
+  color: #B69AFF;
+}
+
+.profile-stats strong {
+  color: #FFFFFF;
+}
+.profile-picture {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #7851C8;
+  margin-bottom: 15px;
+}
+.user-card .profile-picture {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #7851C8;
+  margin-bottom: 10px;
+}
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 15px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar h2 {
+    font-size: 25px;
+  }
+
+  .navbar button {
+    margin-top: 10px;
+  }
+
+  .feed {
+    width: 95%;
+    padding: 10px;
+  }
+
+  .profile-section,
+  .users-section,
+  .create-post,
+  .posts-section {
+    padding: 20px 12px;
+    margin-bottom: 20px;
+  }
+
+  .profile-card,
+  .user-card,
+  .post-card {
+    padding: 20px 12px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .edit-profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .edit-profile-form input,
+  .edit-profile-form button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .profile-picture {
+    width: 90px;
+    height: 90px;
+  }
+
+  .create-post textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
